@@ -75,7 +75,7 @@ Simulation Results
 <img width="871" height="237" alt="Screenshot 2026-12-08 105100" src="https://github.com/user-attachments/assets/718cd607-355f-492d-ad01-ba47e93c5b8e" />
 <img width="876" height="227" alt="Screenshot 2026-12-08 105119" src="https://github.com/user-attachments/assets/0fd21955-14cc-4aba-a409-4d2fff4e723e" />
 
- ID vs. VDS for different values of VGS.
+ 
 
 
 
